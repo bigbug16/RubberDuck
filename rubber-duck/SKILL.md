@@ -56,3 +56,11 @@ Less structure = actually gets used.
 **Why project root?**
 The notes are about *this* project's code. They live next to that code.
 If the project moves, the notes move with it. If the project is shared, the notes are shared too.
+
+**Why append-only?**
+Editing old notes is busywork that adds no value.
+The log is a timeline — each entry is a snapshot of understanding at that moment.
+If understanding evolves, the newer entry shows that evolution naturally.
+**Why markdown?**
+Readable in any editor, any OS, any tool. No dependencies.
+If someone opens this file in 2 years with a different setup, it still works.
