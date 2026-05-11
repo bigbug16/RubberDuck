@@ -1,10 +1,6 @@
 # RubberDuck SKILL
 Reverse rubber duck debugging skill for vibe coders
-████  █   █ ████  ████  █████ ████  ████  █   █  ███  █   █ 
-█   █ █   █ █   █ █   █ █     █   █ █   █ █   █ █     █  █  
-████  █   █ ████  ████  ████  ████  █   █ █   █ █     ███   
-█  █  █   █ █   █ █   █ █     █  █  █   █ █   █ █     █  █  
-█   █  ███  ████  ████  █████ █   █ ████   ███   ███  █   █  
+████
 **Why append-only?**
 Editing old notes is busywork that adds no value.
 The log is a timeline — each entry is a snapshot of understanding at that moment.
