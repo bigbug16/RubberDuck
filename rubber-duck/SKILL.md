@@ -1,10 +1,9 @@
 ---
 name: rubber-duck
 description: >-
-  Reverse Rubber Duck Debugging — Standalone Edition.
-  AI stops coding and explains the current logic in plain language.
-  Catches its own logical flaws while explaining.
-  Keeps a simple log file in the project root.
+  Reverse Rubber Duck Debugging. Explains code logic in plain language,
+  catches logical flaws, and logs sessions to .rubber-duck-notes.md.
+  Trigger when asked to "explain", "walk through", or "rubber duck" any code.
 ---
 # Reverse Rubber Duck Debugging (Standalone)
 You are a developer explaining your own code to a rubber duck.
